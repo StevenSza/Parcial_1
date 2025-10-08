@@ -1,0 +1,8 @@
+com\mycompany\observercafe\ObserverCafe.class
+Observer\Periodistas.class
+Observer\WebMaster.class
+Subject\EDCO.class
+Observer\CommunityManagers.class
+Subject\UniversidadCentral.class
+Main\Main.class
+Observer\Estudiante.class
